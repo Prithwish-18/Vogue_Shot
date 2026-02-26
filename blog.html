@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Premier Models</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet" />
+    <style>
+        /* Internal specific styles for blog to keep it simple */
+        .page-header {
+            padding: 10vw 4vw 2vw;
+            border-bottom: 2px solid black;
+        }
+
+        .page-header h1 {
+            font-family: 'Monument';
+            font-size: 6vw;
+            text-transform: uppercase;
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            width: 100%;
+        }
+
+        .blog-item {
+            border-bottom: 2px solid black;
+            border-right: 2px solid black;
+            padding: 4vw;
+        }
+
+        .blog-item:nth-child(2n) {
+            border-right: none;
+        }
+
+        .blog-item img {
+            width: 100%;
+            height: 30vw;
+            object-fit: cover;
+            margin-bottom: 2vw;
+        }
+
+        .blog-content h3 {
+            font-family: 'newsreader';
+            font-size: 2vw;
+            margin-bottom: 1vw;
+        }
+
+        .blog-content p {
+            font-family: 'Gilroy';
+            font-size: 1vw;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 768px) {
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .blog-item {
+                border-right: none;
+            }
+
+            .blog-item img {
+                height: 60vw;
+            }
+
+            .blog-content h3 {
+                font-size: 5vw;
+            }
+
+            .blog-content p {
+                font-size: 3.5vw;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="main">
+        <!-- Reused Nav -->
+        <div id="nav">
+            <h1>premier</h1>
+            <h2><a href="index.html" style="text-decoration:none; color:inherit;">Home</a></h2>
+            <h2>Women / Man</h2>
+            <h2><a href="blog.html" style="text-decoration:none; color:inherit;">Blog</a> / <a href="contact.html"
+                    style="text-decoration:none; color:inherit;">Contact</a></h2>
+            <h2><i class="ri-search-line"></i></h2>
+            <div id="nav-menu-icon"><i class="ri-menu-3-line"></i></div>
+        </div>
+
+        <div class="page-header">
+            <h1>Blog</h1>
+        </div>
+
+        <div class="blog-grid">
+            <div class="blog-item">
+                <img src="https://images.unsplash.com/photo-1554350342-84cbb65fd7c6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTI0fHxwb3J0cmFpdHxlbnwwfHwwfHx8MA%3D%3D"
+                    alt="Fashion 1">
+                <div class="blog-content">
+                    <h3>Jack Thompson features in a story crossing bridges for i-D Magazine</h3>
+                    <p>Shot by Maxwell Tomlinson, styled by Louise Prier Tisdall.</p>
+                </div>
+            </div>
+            <div class="blog-item">
+                <img src="https://images.unsplash.com/photo-1646077343137-0cde1fd36db0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Fashion 2">
+                <div class="blog-content">
+                    <h3>As London Fashion Week has come to an end</h3>
+                    <p>We've made a list of our fresh new faces & showgirls who have hard walked for some of the biggest
+                        designers.</p>
+                </div>
+            </div>
+            <div class="blog-item">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1288&auto=format&fit=crop"
+                    alt="Fashion 3">
+                <div class="blog-content">
+                    <h3>"Body" and "No Lie" - 90s inspired R&B sound</h3>
+                    <p>Drawing a new comparison to Dua Lipa.</p>
+                </div>
+            </div>
+            <div class="blog-item">
+                <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=1170&auto=format&fit=crop"
+                    alt="Fashion 4">
+                <div class="blog-content">
+                    <h3>New Faces of 2026</h3>
+                    <p>Discover the new talent joining Premier Model Management this season.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reused Footer Structure -->
+        <div id="footer">
+            <div class="footer-bottom">
+                <div class="footer-col" id="f-col-1">
+                    <h1>premier<sup>®</sup></h1>
+                    <h2>model management</h2>
+                </div>
+                <div class="footer-col" id="f-col-2">
+                    <p>Models</p>
+                    <p>Women / Man</p>
+                </div>
+                <div class="footer-col" id="f-col-3">
+                    <div class="f-links">
+                        <a href="#">Agency</a> / <a href="blog.html">Blog</a> / <a href="#">Information</a> / <a
+                            href="contact.html">Contact us</a>
+                    </div>
+                    <div class="f-socials">
+                        <i class="ri-instagram-line"></i>
+                        <i class="ri-twitter-x-line"></i>
+                        <i class="ri-facebook-box-fill"></i>
+                        <i class="ri-youtube-fill"></i>
+                        <i class="ri-linkedin-fill"></i>
+                    </div>
+                    <div class="f-copy">
+                        <p>&copy; All content Copyright <br> PREMIER MODELS Inc. 1981-2020 / or their respective <br>
+                            owners where indicated</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

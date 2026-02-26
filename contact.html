@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Premier Models</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet" />
+    <style>
+        .contact-container {
+            display: flex;
+            min-height: 80vh;
+            border-bottom: 2px solid black;
+        }
+
+        .contact-info {
+            flex: 1;
+            border-right: 2px solid black;
+            padding: 5vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .contact-form {
+            flex: 1;
+            padding: 5vw;
+            background-color: #f0f0f0;
+        }
+
+        .contact-info h1 {
+            font-family: 'Monument';
+            font-size: 4vw;
+            margin-bottom: 2vw;
+            text-transform: uppercase;
+        }
+
+        .contact-info p {
+            font-family: 'Gilroy';
+            font-size: 1.2vw;
+            margin-bottom: 1vw;
+            line-height: 1.6;
+        }
+
+        .form-group {
+            margin-bottom: 2vw;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: 'Gilroy';
+            font-weight: 700;
+            margin-bottom: 0.5vw;
+            font-size: 1.2vw;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1vw;
+            border: 1px solid black;
+            background: transparent;
+            font-family: 'Gilroy';
+            font-size: 1vw;
+        }
+
+        .form-group textarea {
+            height: 10vw;
+            resize: none;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            border: none;
+            padding: 1vw 3vw;
+            font-family: 'Gilroy';
+            font-size: 1.2vw;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        @media (max-width: 768px) {
+            .contact-container {
+                flex-direction: column;
+            }
+
+            .contact-info {
+                border-right: none;
+                border-bottom: 2px solid black;
+            }
+
+            .contact-info h1 {
+                font-size: 8vw;
+            }
+
+            .contact-info p {
+                font-size: 3.5vw;
+            }
+
+            .form-group label {
+                font-size: 3.5vw;
+            }
+
+            .form-group input,
+            .form-group textarea {
+                padding: 3vw;
+                font-size: 3.5vw;
+            }
+
+            .form-group textarea {
+                height: 30vw;
+            }
+
+            button {
+                padding: 3vw 8vw;
+                font-size: 4vw;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="main">
+        <!-- Reused Nav -->
+        <div id="nav">
+            <h1>premier</h1>
+            <h2><a href="index.html" style="text-decoration:none; color:inherit;">Home</a></h2>
+            <h2>Women / Man</h2>
+            <h2><a href="blog.html" style="text-decoration:none; color:inherit;">Blog</a> / <a href="contact.html"
+                    style="text-decoration:none; color:inherit;">Contact</a></h2>
+            <h2><i class="ri-search-line"></i></h2>
+            <div id="nav-menu-icon"><i class="ri-menu-3-line"></i></div>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h1>Contact Us</h1>
+                <p>40-42 Parker Street<br>London WC2B 5PQ</p>
+                <p>Tel: +44 (0) 20 7331 1400</p>
+                <p>Email: info@premiermodelmanagement.com</p>
+            </div>
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="button">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Reused Footer Structure -->
+        <div id="footer">
+            <div class="footer-bottom">
+                <div class="footer-col" id="f-col-1">
+                    <h1>premier<sup>®</sup></h1>
+                    <h2>model management</h2>
+                </div>
+                <div class="footer-col" id="f-col-2">
+                    <p>Models</p>
+                    <p>Women / Man</p>
+                </div>
+                <div class="footer-col" id="f-col-3">
+                    <div class="f-links">
+                        <a href="#">Agency</a> / <a href="blog.html">Blog</a> / <a href="#">Information</a> / <a
+                            href="contact.html">Contact us</a>
+                    </div>
+                    <div class="f-socials">
+                        <i class="ri-instagram-line"></i>
+                        <i class="ri-twitter-x-line"></i>
+                        <i class="ri-facebook-box-fill"></i>
+                        <i class="ri-youtube-fill"></i>
+                        <i class="ri-linkedin-fill"></i>
+                    </div>
+                    <div class="f-copy">
+                        <p>&copy; All content Copyright <br> PREMIER MODELS Inc. 1981-2020 / or their respective <br>
+                            owners where indicated</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
